@@ -65,7 +65,6 @@
 </template>
 
 <script setup lang="ts">
-import { ElMessageBox } from 'element-plus'
 import Breadcrumb from '@/components/Breadcrumb/index.vue'
 import TopNav from '@/components/TopNav/index.vue'
 import TopBar from './TopBar/index.vue'
@@ -259,7 +258,7 @@ async function toggleTheme(event?: MouseEvent): Promise<void> {
 
         svg {
           transition: transform 0.3s;
-          
+
           &:hover {
             transform: scale(1.15);
           }
